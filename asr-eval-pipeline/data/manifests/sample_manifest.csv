@@ -1,0 +1,6 @@
+id,language,audio_path,reference
+da_001,da,data/samples/da_001.wav,Jeg vil gerne tjekke min saldo
+da_002,da,data/samples/da_002.wav,Hvornår åbner kontoret i morgen
+en_001,en,data/samples/en_001.wav,I would like to check my balance
+en_002,en,data/samples/en_002.wav,What time does the office open tomorrow
+da_test,da,data/samples/da_test.m4a,Det er en test
